@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio – Michael Angelo Castillo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <header>
+    <h1>Michael Angelo Castillo</h1>
+    <p>Web Developer • Programmer • Tech Enthusiast</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <!-- About (kept simple) -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;">
+        <img src="img/Picture.jpg" style="width:160px; height:160px; border-radius:50%; background:#ddd; object-fit:cover; object-position:center top; display:block; margin:auto;">
+        <div style="max-width:760px;">
+          <p style="margin:0 0 8px 0; text-align: justify;">Motivated and detail-oriented Information Technology graduate with hands-on experience in web development, database management, and computer system troubleshooting and maintenance. Proven ability to work effectively in team based environments. Eager to apply and grow technical skills in a dynamic and challenging IT role.</p>
+          <p style="margin:0;color:var(--muted);font-size:.95rem;"> • Punta Sta.ana Manila, Philippines • Open for work</p>
+        </div>
+      </div>
+      <h2 style="text-align:center; margin-bottom:20px;">Work Experience</h2>
+  
+      <div style="display:flex; flex-direction:column; gap:20px; max-width:800px; margin:auto;">
+    
+    <!-- Experience 1 -->
+       <div style="background:#f5f4f4;; padding:16px; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.08);">
+          <h3 style="margin:0 0 4px 0;">Technical Support Intern</h3>
+          <p style="margin:0; color:var(--muted); font-size:.95rem;">JDM Corporation • February 2025 – May 2025</p>
+          <ul style="margin:8px 0 0 20px; color:#333;">
+           <li>Troubleshooting, cleaning, and building PCs for clients</li>
+           <li>Installing operating systems and software setups</li>
+           <li>Assisting customers with hardware and software issues</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <!-- Project Card 1 (with gallery) -->
+      <article class="project-card" id="project-1">
+        <div class="proj-text">
+          <h3 class="proj-title">Coffee Shop Admin Page</h3>
+          <div class="proj-role">Role: Frontend / Backend</div>
+          <p class="proj-desc" style="text-align: justify;">Description: A comprehensive Coffee Shop Management System that
+             integrates sales tracking, menu and inventory management, and data analytics.
+             The system allows monitoring of sales performance, inventory levels, and menu trends,
+             while also generating detailed reports for informed decision-making and efficient operations.
+          </p>
+          <div class="proj-tools">Tools: HTML, CSS, JS, PHP</div>
+          <div class="meta-row">
+            <div>Team: 2</div>
+            <div>Year: 2025</div>
+          </div>
+        </div>
+
+        <div class="proj-gallery-wrap">
+          <div class="gallery" data-project="1">
+            <img class="thumb" src="img/coffee1.jpg" alt="P1-1">
+            <img class="thumb" src="img/coffee2.jpg" alt="P1-2">
+            <img class="thumb" src="img/coffee3.jpg" alt="P1-3">
+            <img class="thumb" src="img/coffee4.jpg" alt="P1-4">
+            <img class="thumb" src="img/coffee5.jpg" alt="P1-5">
+          </div>
+        </div>
+      </article>
+
+      <!-- Project Card 2 (with gallery) -->
+      <article class="project-card" id="project-2">
+        <div class="proj-text">
+          <h3 class="proj-title">Employee Management System</h3>
+          <div class="proj-role">Role: Backend</div>
+          <p class="proj-desc" style="text-align: justify;">Description: An Employee Management System that allows storing and managing employee information efficiently.
+             The system can generate reports on employee data, making it easier to monitor,
+             analyze, and manage the workforce effectively.</p>
+          <div class="proj-tools">Tools: MySQL, PHP, HTML, CSS, JS</div>
+          <div class="meta-row">
+            <div>Team: 5</div>
+            <div>Year: 2024</div>
+          </div>
+        </div>
+
+        <div class="proj-gallery-wrap">
+          <div class="gallery" data-project="2">
+            <img class="thumb" src="img/employee1.jpg" alt="P2-1">
+            <img class="thumb" src="img/employee2.jpg" alt="P2-2">
+            <img class="thumb" src="img/employee3.jpg" alt="P2-3">
+          </div>
+        </div>
+      </article>
+
+      <!-- Project Card 3 (with gallery) -->
+      <article class="project-card" id="project-3">
+        <div class="proj-text">
+          <h3 class="proj-title">Barangay Management System</h3>
+          <div class="proj-role">Role: Backend</div>
+          <p class="proj-desc" style="text-align: justify;">Description: A Barangay Management System that provides
+             information on upcoming events and community updates. It also allows residents and officials
+             to submit reports,helping streamline communication and community management.</p>
+          <div class="proj-tools">Tools: PHP, MySQL, HTML, CSS, JS</div>
+          <div class="meta-row">
+            <div>Team: 3</div>
+            <div>Year: 2023</div>
+          </div>
+        </div>
+
+        <div class="proj-gallery-wrap">
+          <div class="gallery" data-project="3">
+            <img class="thumb" src="img/brgy1.jpg" alt="P3-1">
+            <img class="thumb" src="img/brgy2.jpg" alt="P3-2">
+            <img class="thumb" src="img/brgy3.jpg" alt="P3-3">
+            <img class="thumb" src="img/brgy4.jpg" alt="P3-4">
+            <img class="thumb" src="img/brgy5.jpg" alt="P3-5">
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- contact -->
+<section id="contact" style="margin-top:26px;">
+  <h2 style="text-align:center;margin-bottom:12px;">Contact</h2>
+  <p style="text-align:center;margin:0 0 6px 0;">
+    Email: michaelangelocastillo0901@gmail.com <br>
+    Phone: 09454252144
+  </p>
+  <p style="text-align:center;margin:0;color:var(--muted);">
+    <a href="https://www.facebook.com/Akiyaneh" target="_blank" style="margin:0 8px; color:inherit;">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://www.instagram.com/milanoc_._" target="_blank" style="margin:0 8px; color:inherit;">
+      <i class="fab fa-instagram"></i>
+    </a>
+  </p>
+</section>
+
+    <footer>
+      © 2025 Michael Angelo Castillo — All Rights Reserved
+    </footer>
+  </div>
+
+  <!-- Overlay popup -->
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <div class="box" role="dialog" aria-modal="true">
+      <div class="close-btn" id="closeBtn" title="Close">✕</div>
+      <img id="overlayImg" src="" alt="Full view">
+    </div>
+  </div>
+
+  <script>
+    // Hover zoom handled with CSS.
+    // Click -> open overlay (works for each .thumb)
+    (function(){
+      const overlay = document.getElementById('overlay');
+      const overlayImg = document.getElementById('overlayImg');
+      const closeBtn = document.getElementById('closeBtn');
+
+      // delegate click on any thumb
+      document.querySelectorAll('.gallery .thumb').forEach(el=>{
+        // if the element has an image src, use it. If empty, overlay will show nothing.
+        el.addEventListener('click', (e)=>{
+          // get the image source; if the element is an <img> tag, use src,
+          // otherwise if it's an element with background, skip.
+          let src = el.getAttribute('src') || '';
+          if(!src){
+            // if no src, show nothing (or you could set a placeholder)
+            return;
+          }
+          overlayImg.src = src;
+          overlay.classList.add('open');
+          overlay.setAttribute('aria-hidden','false');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+
+      // close by clicking overlay background
+      overlay.addEventListener('click', (e)=>{
+        if(e.target === overlay) closeOverlay();
+      });
+
+      closeBtn.addEventListener('click', closeOverlay);
+
+      document.addEventListener('keydown', (e)=>{
+        if(e.key === 'Escape' && overlay.classList.contains('open')) closeOverlay();
+      });
+
+      function closeOverlay(){
+        overlay.classList.remove('open');
+        overlay.setAttribute('aria-hidden','true');
+        overlayImg.src = '';
+        document.body.style.overflow = '';
+      }
+    })();
+  </script>
+
+</body>
+</html>
